@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise Landing Page",
+  "description": "Modern enterprise landing page with Next.js and Tailwind CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
