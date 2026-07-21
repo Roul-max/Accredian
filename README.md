@@ -1,39 +1,53 @@
 # Accredian Enterprise
 
-A responsive partial clone of the Accredian Enterprise landing page, built with Next.js App Router and Tailwind CSS for an internship assignment submission.
+A responsive partial clone of the Accredian Enterprise website, built with Next.js App Router and Tailwind CSS for a frontend assignment submission.
 
-## Live Preview
+## Live Demo
 
-- Vercel deployment: `Add your deployed URL here`
+- Vercel: https://accredians.vercel.app/
 
 ## Repository
 
-- GitHub: `Add your repository link here`
+- GitHub: Add your GitHub repository URL here
 
-## Features Implemented
+## Project Overview
 
-- Landing page with all core sections
+This project recreates the core experience of the Accredian Enterprise landing page with a focus on clean structure, reusable components, and responsive behavior across mobile and desktop screens.
+
+The implementation includes:
+
+- A polished landing page with all major sections
 - Sticky navigation and footer
-- Fully responsive layout for mobile and desktop
-- Reusable section and UI components
-- Smooth anchor-based navigation between sections
-- Lead capture form with API route validation
-- Clean component structure with TypeScript
+- Smooth section-based navigation
+- A reusable component-driven architecture
+- A lead capture form powered by a Next.js API route
+
+## Features
+
+- Responsive hero section with strong visual hierarchy
+- Programs, features, testimonials, FAQ, and CTA sections
+- Mobile-friendly navigation menu
+- Section anchors that work across routes
+- API-backed lead submission form with validation
+- Clean UI built with Tailwind CSS
+- TypeScript-based component structure
 
 ## Tech Stack
 
 - Next.js 15
 - React 19
-- Tailwind CSS
 - TypeScript
+- Tailwind CSS
 - Motion
 - Lucide React
 
-## Project Structure
+## Folder Structure
 
 ```bash
 app/
   api/leads/route.ts
+  contact-sales/page.tsx
+  login/page.tsx
   globals.css
   layout.tsx
   page.tsx
@@ -57,74 +71,91 @@ types/
 
 ## Setup Instructions
 
-1. Install dependencies:
+1. Clone the repository.
+2. Install dependencies:
 
 ```bash
 npm install
 ```
 
-2. Run the development server:
+3. Start the development server:
 
 ```bash
 npm run dev
 ```
 
-3. Open the app:
+4. Open the application:
 
 ```bash
 http://localhost:3000
 ```
 
-4. Build for production:
+5. Create a production build:
 
 ```bash
 npm run build
 ```
 
-## Approach Taken
+## API Integration
 
-I rebuilt the page as a modular landing experience rather than a single large component. Each major section lives in its own component, and shared primitives like `Container`, `Badge`, and `SectionHeading` keep the UI consistent.
+The lead capture form in the CTA section submits data to:
 
-The page is structured around anchor navigation so the navbar can jump smoothly to the right sections. The lead capture area uses a Next.js API route to validate form input and simulate submission handling.
+```bash
+/api/leads
+```
 
-To keep the initial load lighter, below-the-fold sections are loaded dynamically in `app/page.tsx`.
+The API route validates required fields, checks email and phone format, and returns a structured success or error response.
+
+## Approach
+
+The site was rebuilt as a modular landing page instead of a single large component. Each section lives in its own component, which keeps the codebase easier to read, update, and reuse.
+
+The layout uses anchor-based navigation so users can jump quickly to the major sections of the page. The CTA form was connected to a dedicated Next.js API route to demonstrate basic backend interaction and validation.
+
+To improve performance and keep the initial page load light, below-the-fold sections are dynamically imported in the home page.
 
 ## AI Usage
 
-AI helped with:
+AI tools were used during development to:
 
-- Scaffolding the initial app structure
-- Drafting repetitive UI sections and reusable components
-- Suggesting validation and form handling patterns
-- Helping polish the README and assignment presentation
+- Scaffold the initial app structure
+- Speed up repetitive section and component creation
+- Suggest form validation and API route patterns
+- Improve README clarity and submission formatting
 
-Manual improvements I made:
+Manual improvements included:
 
-- Refined the layout and spacing for a cleaner visual hierarchy
-- Reworked navigation so section links actually land correctly
-- Fixed build portability issues for Windows and deployment
-- Removed network-dependent Google font loading
-- Verified the production build locally after fixes
+- Refining spacing, typography, and visual hierarchy
+- Fixing navigation so section links work from every page
+- Cleaning up route behavior and responsiveness
+- Verifying production build stability
+- Polishing the final submission documentation
 
-## What I Would Improve With More Time
+## Bonus Work
 
-- Replace mock content with real Accredian data
-- Persist lead submissions to a database instead of simulating storage
+- Lead capture form implemented
+- API route added for form submission and validation
+
+## Future Improvements
+
+If more time were available, I would:
+
+- Persist lead submissions to a real database
 - Add analytics for conversion tracking
-- Add more precise motion polish for key interactions
-- Expand accessibility testing and keyboard navigation checks
-- Add real destination pages for footer/company links
+- Expand accessibility testing
+- Add more polished motion and micro-interactions
+- Replace placeholder content with final branded content
 
 ## Deployment Notes
 
-- The project is ready to deploy on Vercel
-- `npm run build` completes successfully
-- If you use external assets in production, make sure they are allowed by your deployment environment
+- Live deployment is available on Vercel
+- The project builds successfully with `npm run build`
+- Recommended deployment platform: Vercel
 
 ## Submission Checklist
 
-- Live Vercel link
-- GitHub repository link
+- Live Vercel link added
+- GitHub repository link added
 - README completed
-- AI usage explained
-- Manual improvements documented
+- AI usage documented
+- Assignment submitted through the form
