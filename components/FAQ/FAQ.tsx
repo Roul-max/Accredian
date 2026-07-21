@@ -15,7 +15,7 @@ export default function FAQ() {
   };
 
   return (
-    <section className="py-24 bg-white border-b border-gray-100">
+    <section id="faq" className="py-24 bg-white border-b border-gray-100 scroll-mt-28">
       <Container className="max-w-4xl">
         <SectionHeading 
           title="Frequently Asked Questions" 

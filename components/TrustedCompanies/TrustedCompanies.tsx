@@ -7,7 +7,7 @@ import { Container } from '@/components/ui/Container';
 
 export default function TrustedCompanies() {
   return (
-    <section className="py-16 bg-white border-b border-gray-100">
+    <section id="trusted-companies" className="py-16 bg-white border-b border-gray-100 scroll-mt-28">
       <Container>
         <p className="text-center text-sm font-semibold text-[#525866] uppercase tracking-[0.2em] mb-12">
           Trusted by leading enterprises worldwide

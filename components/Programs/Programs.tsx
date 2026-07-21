@@ -9,7 +9,7 @@ import { Badge } from '@/components/ui/Badge';
 
 export default function Programs() {
   return (
-    <section id="programs" className="py-24 bg-[#FAFAFA] border-b border-gray-100">
+    <section id="programs" className="py-24 bg-[#FAFAFA] border-b border-gray-100 scroll-mt-28">
       <Container>
         <SectionHeading 
           title="Flagship Enterprise Programs" 

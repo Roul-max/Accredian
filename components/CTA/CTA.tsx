@@ -49,7 +49,7 @@ export default function CTA() {
   };
 
   return (
-    <section className="py-32 bg-[#11141D] relative overflow-hidden">
+    <section id="proposal" className="py-32 bg-[#11141D] relative overflow-hidden scroll-mt-28">
       <Container className="relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
           

@@ -16,7 +16,7 @@ const REASONS = [
 
 export default function WhyChooseUs() {
   return (
-    <section className="py-24 bg-white border-b border-gray-100 overflow-hidden">
+    <section id="why-choose-us" className="py-24 bg-white border-b border-gray-100 overflow-hidden scroll-mt-28">
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
           <motion.div

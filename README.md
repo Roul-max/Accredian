@@ -1,92 +1,130 @@
-# Accredian Enterprise - Landing Page
+# Accredian Enterprise
 
-A modern, highly-responsive enterprise landing page built with Next.js 15, React 19, and Tailwind CSS. This project serves as an internship assignment submission for Accredian.
+A responsive partial clone of the Accredian Enterprise landing page, built with Next.js App Router and Tailwind CSS for an internship assignment submission.
 
-## 🚀 Features
+## Live Preview
 
-- **Next.js 15 App Router**: Built using the latest Next.js paradigms.
-- **Responsive Design**: Flawlessly adapts to desktop, laptop, tablet, and mobile screens.
-- **Modern UI**: Polished interface with Framer Motion animations, Lucide icons, and Tailwind utility classes.
-- **Lead Capture API**: Integrated mock API route (`POST /api/leads`) with form validation.
-- **Component Architecture**: Highly reusable component structure with dedicated `components/ui` folder.
-- **Type-Safe**: Developed completely in TypeScript with defined interfaces.
+- Vercel deployment: `Add your deployed URL here`
 
-## 🛠️ Tech Stack
+## Repository
 
-- **Framework**: Next.js 15 (App Router)
-- **Library**: React 19
-- **Styling**: Tailwind CSS (v4)
-- **Animations**: Framer Motion
-- **Icons**: Lucide React
-- **Language**: TypeScript
+- GitHub: `Add your repository link here`
 
-## 📁 Folder Structure
+## Features Implemented
 
+- Landing page with all core sections
+- Sticky navigation and footer
+- Fully responsive layout for mobile and desktop
+- Reusable section and UI components
+- Smooth anchor-based navigation between sections
+- Lead capture form with API route validation
+- Clean component structure with TypeScript
+
+## Tech Stack
+
+- Next.js 15
+- React 19
+- Tailwind CSS
+- TypeScript
+- Motion
+- Lucide React
+
+## Project Structure
+
+```bash
+app/
+  api/leads/route.ts
+  globals.css
+  layout.tsx
+  page.tsx
+components/
+  CTA/
+  FAQ/
+  Features/
+  Footer/
+  Hero/
+  Navbar/
+  Programs/
+  Testimonials/
+  TrustedCompanies/
+  WhyChooseUs/
+  ui/
+lib/
+  data.ts
+types/
+  index.ts
 ```
-├── app/
-│   ├── api/leads/route.ts    # Lead capture API endpoint
-│   ├── globals.css           # Global Tailwind CSS
-│   ├── layout.tsx            # Root layout and metadata
-│   └── page.tsx              # Main landing page
-├── components/
-│   ├── CTA/                  # Lead capture section
-│   ├── FAQ/                  # Accordion questions
-│   ├── Features/             # Enterprise features
-│   ├── Footer/               # Site footer
-│   ├── Hero/                 # Main hero section
-│   ├── Navbar/               # Sticky navigation
-│   ├── Programs/             # Program offerings
-│   ├── Testimonials/         # Client reviews
-│   ├── TrustedCompanies/     # Partner logos
-│   ├── WhyChooseUs/          # Value proposition
-│   └── ui/                   # Reusable base components (Container, Badge, etc.)
-├── lib/
-│   └── data.ts               # Hardcoded data for sections
-└── types/
-    └── index.ts              # TypeScript interfaces
+
+## Setup Instructions
+
+1. Install dependencies:
+
+```bash
+npm install
 ```
 
-## 🔧 Installation & Running Locally
+2. Run the development server:
 
-1. Clone the repository:
-   ```bash
-   git clone <repo-url>
-   cd accredian-enterprise
-   ```
+```bash
+npm run dev
+```
 
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
+3. Open the app:
 
-3. Run the development server:
-   ```bash
-   npm run dev
-   ```
+```bash
+http://localhost:3000
+```
 
-4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+4. Build for production:
 
-## 🤖 AI Usage & Manual Improvements
+```bash
+npm run build
+```
 
-This project was built with the assistance of an AI coding agent to quickly scaffold the application structure, generate boilerplate code, and implement standard UI patterns. 
+## Approach Taken
 
-**Final Production Review Enhancements (Tech Lead Polish):**
-- Resolved React Hook warning (`react-hooks/set-state-in-effect`) in `use-mobile.ts`.
-- Implemented **dynamic imports** in `app/page.tsx` for below-the-fold components to improve initial page load performance and reduce bundle size.
-- Added comprehensive SEO metadata to `app/layout.tsx` including `metadataBase` and `twitter` card configurations.
-- Fixed unescaped entities (quotes) across JSX components to comply with Next.js ESLint guidelines.
-- Sanitized input fields in `/api/leads` by trimming trailing/leading whitespaces before validation.
-- Overrode `NODE_ENV` in build script to resolve Next.js 15 prerendering consistency issues.
+I rebuilt the page as a modular landing experience rather than a single large component. Each major section lives in its own component, and shared primitives like `Container`, `Badge`, and `SectionHeading` keep the UI consistent.
 
-## 🚀 Deployment
+The page is structured around anchor navigation so the navbar can jump smoothly to the right sections. The lead capture area uses a Next.js API route to validate form input and simulate submission handling.
 
-This project is optimized for deployment on **Vercel**. 
-Simply push to a GitHub repository and connect it to Vercel for automatic deployments. The build process uses `next build` and has zero warnings.
+To keep the initial load lighter, below-the-fold sections are loaded dynamically in `app/page.tsx`.
 
-## 🔮 Future Improvements
+## AI Usage
 
-- **Database Integration**: Connect the `/api/leads` endpoint to a real database (PostgreSQL/Supabase).
-- **CMS Integration**: Connect `lib/data.ts` to Sanity or Contentful for dynamic content updates.
-- **Analytics**: Add Google Analytics and Mixpanel for tracking lead conversions.
-- **Dark Mode**: Add full dark mode support across all components.
-- **i18n**: Internationalization support for global enterprise clients.
+AI helped with:
+
+- Scaffolding the initial app structure
+- Drafting repetitive UI sections and reusable components
+- Suggesting validation and form handling patterns
+- Helping polish the README and assignment presentation
+
+Manual improvements I made:
+
+- Refined the layout and spacing for a cleaner visual hierarchy
+- Reworked navigation so section links actually land correctly
+- Fixed build portability issues for Windows and deployment
+- Removed network-dependent Google font loading
+- Verified the production build locally after fixes
+
+## What I Would Improve With More Time
+
+- Replace mock content with real Accredian data
+- Persist lead submissions to a database instead of simulating storage
+- Add analytics for conversion tracking
+- Add more precise motion polish for key interactions
+- Expand accessibility testing and keyboard navigation checks
+- Add real destination pages for footer/company links
+
+## Deployment Notes
+
+- The project is ready to deploy on Vercel
+- `npm run build` completes successfully
+- If you use external assets in production, make sure they are allowed by your deployment environment
+
+## Submission Checklist
+
+- Live Vercel link
+- GitHub repository link
+- README completed
+- AI usage explained
+- Manual improvements documented

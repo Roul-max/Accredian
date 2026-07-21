@@ -15,7 +15,7 @@ const iconMap: Record<string, React.ElementType> = {
 
 export default function Features() {
   return (
-    <section id="features" className="py-24 bg-white border-b border-gray-100">
+    <section id="features" className="py-24 bg-white border-b border-gray-100 scroll-mt-28">
       <Container>
         <SectionHeading 
           title="Designed for Enterprise Success" 

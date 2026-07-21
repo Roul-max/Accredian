@@ -9,7 +9,7 @@ import { SectionHeading } from '@/components/ui/SectionHeading';
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="py-24 bg-[#FAFAFA] border-b border-gray-100">
+    <section id="testimonials" className="py-24 bg-[#FAFAFA] border-b border-gray-100 scroll-mt-28">
       <Container>
         <SectionHeading 
           title="What Our Partners Say" 
